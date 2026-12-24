@@ -1,0 +1,8 @@
+data/
+results/
+pulls/
+cache/
+ext/
+__pycache__/
+*.pyc
+.venv/
